@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel Administrador - Rincón del Carmen</title>
+    <link rel="stylesheet" href="assets/styles/global.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container">
+            <h1>Rincón del Carmen</h1>
+            <button class="hamburger" id="hamburger">☰</button>
+            <ul id="nav-menu">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="reservas.html">Reservas</a></li>
+                <li><a href="admin.html">Admin</a></li>
+                <li><a href="index.html" onclick="logout()">Cerrar Sesión</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container" style="margin-top: 30px;">
+        <h2 style="text-align: center; margin-bottom: 30px;">Panel de Administrador</h2>
+
+        <!-- Tabs -->
+        <div style="display: flex; gap: 10px; margin-bottom: 25px; flex-wrap: wrap;">
+            <button onclick="showTab(1)" class="btn-primary tab-btn active" id="tab1">Reservas</button>
+            <button onclick="showTab(2)" class="btn-primary tab-btn" id="tab2">Habitaciones</button>
+        </div>
+
+        <!-- Tab 1: Reservas -->
+        <div id="tab-content-1">
+            <h3>Reservas Realizadas</h3>
+            <div id="lista-reservas" class="grid"></div>
+        </div>
+
+        <!-- Tab 2: Gestionar Habitaciones --><!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Iniciar Sesión - Rincón del Carmen</title>
+        <link rel="stylesheet" href="assets/styles/global.css">
+    </head>
+    <body>
+    
+        <!-- Navbar -->
+        <nav class="navbar">
+            <div class="container">
+                <h1>Rincón del Carmen</h1>
+                <button class="hamburger" id="hamburger">☰</button>
+                <ul id="nav-menu">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="reservas.html">Reservas</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                    <li><a href="login.html">Iniciar Sesión</a></li>
+                </ul>
+            </div>
+        </nav>
+    
+        <div class="container" style="max-width: 420px; margin-top: 40px;">
+    
+            <div class="room-card" style="padding: 30px 25px;">
+                <h2 style="text-align: center; margin-bottom: 25px;">Iniciar Sesión</h2>
+                
+                <form id="login-form">
+                    <div style="margin-bottom: 18px;">
+                        <label><strong>Email</strong></label>
+                        <input type="email" id="email" required 
+                               style="width: 100%; padding: 14px; border: 1px solid #ccc; border-radius: 8px; font-size: 1rem;">
+                    </div>
+    
+                    <div style="margin-bottom: 25px;">
+                        <label><strong>Contraseña</strong></label>
+                        <input type="password" id="password" required 
+                               style="width: 100%; padding: 14px; border: 1px solid #ccc; border-radius: 8px; font-size: 1rem;">
+                    </div>
+    
+                    <button type="submit" class="btn-primary" 
+                            style="width: 100%; padding: 14px; font-size: 1.1rem;">
+                        Ingresar
+                    </button>
+                </form>
+    
+                <p style="text-align: center; margin-top: 20px;">
+                    ¿No tienes cuenta? <a href="register.html" style="color: var(--accent);">Regístrate aquí</a>
+                </p>
+            </div>
+    
+        </div>
+    
+        <footer>
+            <div class="container">
+                <p>&copy; 2026 Hotel Rincón del Carmen</p>
+            </div>
+        </footer>
+    
+        <script src="JS/app.js"></script>
+    </body>
+    </html>
+        <div id="tab-content-2" style="display: none;">
+            <h3>Agregar Nueva Habitación</h3>
+            <div class="room-card" style="padding: 25px;">
+                <form id="nueva-habitacion-form">
+                    <input type="text" id="nombre-hab" placeholder="Nombre de la habitación" required style="width:100%; padding:12px; margin-bottom:12px; border-radius:8px;">
+                    <input type="number" id="camas" placeholder="Número de camas" required style="width:100%; padding:12px; margin-bottom:12px; border-radius:8px;">
+                    <input type="number" id="personas" placeholder="Máximo de personas" required style="width:100%; padding:12px; margin-bottom:12px; border-radius:8px;">
+                    <input type="number" id="precio-hab" placeholder="Precio por noche" required style="width:100%; padding:12px; margin-bottom:20px; border-radius:8px;">
+                    
+                    <button type="submit" class="btn-primary" style="width:100%;">Agregar Habitación</button>
+                </form>
+            </div>
+
+            <h3 style="margin-top: 40px;">Habitaciones Actuales</h3>
+            <div id="lista-habitaciones" class="grid"></div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Hotel Rincón del Carmen - Panel Administrador</p>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
